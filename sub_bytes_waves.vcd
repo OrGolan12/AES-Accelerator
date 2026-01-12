@@ -1,0 +1,196 @@
+$date
+	Mon Jan 12 11:35:11 2026
+$end
+$version
+	Icarus Verilog
+$end
+$timescale
+	1s
+$end
+$scope module tb_sub_bytes $end
+$var wire 128 ! state_out [127:0] $end
+$var reg 1 " clk $end
+$var reg 128 # state_in [127:0] $end
+$scope module sb $end
+$var wire 128 $ state_in [127:0] $end
+$var wire 128 % state_out [127:0] $end
+$scope begin genblk1[0] $end
+$var parameter 2 & i $end
+$scope module sb $end
+$var wire 8 ' byte_in [7:0] $end
+$var wire 8 ( byte_out [7:0] $end
+$upscope $end
+$upscope $end
+$scope begin genblk1[1] $end
+$var parameter 2 ) i $end
+$scope module sb $end
+$var wire 8 * byte_in [7:0] $end
+$var wire 8 + byte_out [7:0] $end
+$upscope $end
+$upscope $end
+$scope begin genblk1[2] $end
+$var parameter 3 , i $end
+$scope module sb $end
+$var wire 8 - byte_in [7:0] $end
+$var wire 8 . byte_out [7:0] $end
+$upscope $end
+$upscope $end
+$scope begin genblk1[3] $end
+$var parameter 3 / i $end
+$scope module sb $end
+$var wire 8 0 byte_in [7:0] $end
+$var wire 8 1 byte_out [7:0] $end
+$upscope $end
+$upscope $end
+$scope begin genblk1[4] $end
+$var parameter 4 2 i $end
+$scope module sb $end
+$var wire 8 3 byte_in [7:0] $end
+$var wire 8 4 byte_out [7:0] $end
+$upscope $end
+$upscope $end
+$scope begin genblk1[5] $end
+$var parameter 4 5 i $end
+$scope module sb $end
+$var wire 8 6 byte_in [7:0] $end
+$var wire 8 7 byte_out [7:0] $end
+$upscope $end
+$upscope $end
+$scope begin genblk1[6] $end
+$var parameter 4 8 i $end
+$scope module sb $end
+$var wire 8 9 byte_in [7:0] $end
+$var wire 8 : byte_out [7:0] $end
+$upscope $end
+$upscope $end
+$scope begin genblk1[7] $end
+$var parameter 4 ; i $end
+$scope module sb $end
+$var wire 8 < byte_in [7:0] $end
+$var wire 8 = byte_out [7:0] $end
+$upscope $end
+$upscope $end
+$scope begin genblk1[8] $end
+$var parameter 5 > i $end
+$scope module sb $end
+$var wire 8 ? byte_in [7:0] $end
+$var wire 8 @ byte_out [7:0] $end
+$upscope $end
+$upscope $end
+$scope begin genblk1[9] $end
+$var parameter 5 A i $end
+$scope module sb $end
+$var wire 8 B byte_in [7:0] $end
+$var wire 8 C byte_out [7:0] $end
+$upscope $end
+$upscope $end
+$scope begin genblk1[10] $end
+$var parameter 5 D i $end
+$scope module sb $end
+$var wire 8 E byte_in [7:0] $end
+$var wire 8 F byte_out [7:0] $end
+$upscope $end
+$upscope $end
+$scope begin genblk1[11] $end
+$var parameter 5 G i $end
+$scope module sb $end
+$var wire 8 H byte_in [7:0] $end
+$var wire 8 I byte_out [7:0] $end
+$upscope $end
+$upscope $end
+$scope begin genblk1[12] $end
+$var parameter 5 J i $end
+$scope module sb $end
+$var wire 8 K byte_in [7:0] $end
+$var wire 8 L byte_out [7:0] $end
+$upscope $end
+$upscope $end
+$scope begin genblk1[13] $end
+$var parameter 5 M i $end
+$scope module sb $end
+$var wire 8 N byte_in [7:0] $end
+$var wire 8 O byte_out [7:0] $end
+$upscope $end
+$upscope $end
+$scope begin genblk1[14] $end
+$var parameter 5 P i $end
+$scope module sb $end
+$var wire 8 Q byte_in [7:0] $end
+$var wire 8 R byte_out [7:0] $end
+$upscope $end
+$upscope $end
+$scope begin genblk1[15] $end
+$var parameter 5 S i $end
+$scope module sb $end
+$var wire 8 T byte_in [7:0] $end
+$var wire 8 U byte_out [7:0] $end
+$upscope $end
+$upscope $end
+$upscope $end
+$upscope $end
+$enddefinitions $end
+$comment Show the parameter values. $end
+$dumpall
+b1111 S
+b1110 P
+b1101 M
+b1100 J
+b1011 G
+b1010 D
+b1001 A
+b1000 >
+b111 ;
+b110 8
+b101 5
+b100 2
+b11 /
+b10 ,
+b1 )
+b0 &
+$end
+#0
+$dumpvars
+b1100011 U
+b0 T
+b10000010 R
+b10001 Q
+b10010011 O
+b100010 N
+b11000011 L
+b110011 K
+b11011 I
+b1000100 H
+b11111100 F
+b1010101 E
+b110011 C
+b1100110 B
+b11110101 @
+b1110111 ?
+b11000100 =
+b10001000 <
+b11101110 :
+b10011001 9
+b10101100 7
+b10101010 6
+b11101010 4
+b10111011 3
+b1001011 1
+b11001100 0
+b11000001 .
+b11011101 -
+b101000 +
+b11101110 *
+b10110 (
+b11111111 '
+b1100011100000101001001111000011000110111111110000110011111101011100010011101110101011001110101001001011110000010010100000010110 %
+b100010010001000110011010001000101010101100110011101111000100010011001101010101011101111001100110111011110111011111111 $
+b100010010001000110011010001000101010101100110011101111000100010011001101010101011101111001100110111011110111011111111 #
+0"
+b1100011100000101001001111000011000110111111110000110011111101011100010011101110101011001110101001001011110000010010100000010110 !
+$end
+#5
+1"
+#10
+0"
+#15
+1"
